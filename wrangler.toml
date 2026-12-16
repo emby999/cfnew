@@ -1,0 +1,8 @@
+name = "cfnew"
+main = "_worker.js"
+compatibility_date = "2026-01-20"
+keep_vars = true
+
+[[kv_namespaces]]
+binding = "C"
+id = "4819bc0f7aea4985857b40ec7c4cdbef"
